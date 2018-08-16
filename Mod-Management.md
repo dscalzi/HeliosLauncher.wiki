@@ -57,7 +57,7 @@ You can toggle drop-in mods by clicking their respective toggle switch. When a d
 
 You can find the mods folder in the instance folder for the corresponding server configuration (`.westeroscraft/instances/{SERVER}/mods`).
 
-*[More information on where to find `.westeroscraft`](../#launcher-data-folder).*
+*[More information on where to find `.westeroscraft`](../wiki#launcher-data-folder).*
 
 ---
 
