@@ -2,5 +2,8 @@
 
 <h1 align="center"> WesterosCraft Launcher Wiki</h1>
 
+<p align="center">A collection of support articles for the WesterosCraft Launcher.</p>
+
 ### Contents
-* Installation
+
+* [Download and Install](https://github.com/WesterosCraftCode/ElectronLauncher/wiki/Download-and-Install)
