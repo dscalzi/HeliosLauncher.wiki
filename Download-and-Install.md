@@ -1,6 +1,8 @@
 <p align="center"><img src="https://github.com/WesterosCraftCode/ElectronLauncher/blob/master/app/assets/images/WesterosSealCircle.png?raw=true" width="150px" height="150px" alt="westeroscraft"></p>
 
-<h1 align="center">WesterosCraft Launcher Wiki</h1>
+<h1 align="center">Download and Install</h1>
+
+<p align="center">Brief instructions on where to download the launcher and how to install it.</p>
 
 ## Downloads
 
