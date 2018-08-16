@@ -6,8 +6,8 @@
 
 ## Wiki Contents
 
-* [Download and Install](https://github.com/WesterosCraftCode/ElectronLauncher/wiki/Download-and-Install)
-* [Mod Management](https://github.com/WesterosCraftCode/ElectronLauncher/wiki/Mod-Management)
+* [Download and Install](../Download-and-Install)
+* [Mod Management](../Mod-Management)
 
 ## Launcher Data Folder
 
