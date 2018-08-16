@@ -13,7 +13,7 @@ The launcher automatically checks for new updates on startup and every five minu
 
 When the launcher find a new update, it is downloaded in the background. You will be notified when the update is ready to install. See the above image for details on this.
 
-### Types of Releases
+## Types of Releases
 
 The launcher has two types of releases, Stable Releases (**Releases**) and **Pre-Releases**.
 
