@@ -8,6 +8,7 @@
 
 * [Download and Install](../wiki/Download-and-Install)
 * [Mod Management](../wiki/Mod-Management)
+* [Auto-Updates](../wiki/Auto-Updates)
 
 ## Why A Custom Launcher?
 
