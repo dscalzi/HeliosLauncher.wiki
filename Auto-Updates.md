@@ -4,4 +4,7 @@
 
 <p align="center">A brief guide to how the launcher handles automatic updates.</p>
 
+<p align="center"><img src="https://i.imgur.com/420VClC.gif" alt="Mod Settings"></p>
+<p align="center"><em>Get notified when the update is ready and install at your convenience.</em></p>
+
 ## How the Auto-Updater Works
