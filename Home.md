@@ -7,3 +7,4 @@
 ### Contents
 
 * [Download and Install](https://github.com/WesterosCraftCode/ElectronLauncher/wiki/Download-and-Install)
+* [Mod Management](https://github.com/WesterosCraftCode/ElectronLauncher/wiki/Mod-Management)
