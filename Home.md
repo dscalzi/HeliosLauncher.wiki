@@ -4,7 +4,20 @@
 
 <p align="center">A collection of support articles for the WesterosCraft Launcher.</p>
 
-### Contents
+## Wiki Contents
 
 * [Download and Install](https://github.com/WesterosCraftCode/ElectronLauncher/wiki/Download-and-Install)
 * [Mod Management](https://github.com/WesterosCraftCode/ElectronLauncher/wiki/Mod-Management)
+
+## Launcher Data Folder
+
+All game files are stored in the the data folder.
+
+#### Locations
+
+* **Windows** `AppData/Roaming/.westeroscraft/`
+* **macOS** `~/Library/Application Support/.westeroscraft/`
+* **Linux** `/home/.westeroscraft/`
+
+Screenshots and world saves are stored in the instance folder for the corresponding server configuration.
+`.westeroscraft/instances/{SERVER}`
