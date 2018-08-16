@@ -6,8 +6,8 @@
 
 ## Wiki Contents
 
-* [Download and Install](../Download-and-Install)
-* [Mod Management](../Mod-Management)
+* [Download and Install](../wiki/Download-and-Install)
+* [Mod Management](../wiki/Mod-Management)
 
 ## Launcher Data Folder
 
