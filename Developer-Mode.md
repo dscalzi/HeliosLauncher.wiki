@@ -46,7 +46,7 @@ You've made changes to WesterosBlocks and wish to test these ingame.
 ```
 * Save the file.
 
-### Step 2 - Manually install the modified file.
+#### Step 2 - Manually install the modified file.
 
 * In the distribution, we've set the version of WesterosBlocks to `test`. As a result, we need to copy our modified file to the following directory. The final path should match the following (including the rename). If you've opted to use a different version name, modify accordingly.
 ```SHELL
