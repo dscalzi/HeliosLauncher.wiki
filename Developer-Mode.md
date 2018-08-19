@@ -10,7 +10,7 @@ Typically, all experimental changes will be live on the test server. If you wish
 
 You've made changes to WesterosBlocks and wish to test these ingame.
 
-#### Step 1- Setup the distribution file for our dev launch.
+#### Step 1 - Setup the distribution file for our dev launch.
 
 * Go to `.westeroscraft`.
 * Copy `distribution.json`
