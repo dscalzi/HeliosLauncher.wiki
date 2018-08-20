@@ -97,3 +97,4 @@ Available Arguments:
 *Releated Release Notes*
 * [*Alpha Update 12*](https://github.com/WesterosCraftCode/ElectronLauncher/releases/tag/v0.0.1-alpha.12)
 * [*Alpha Update 11*](https://github.com/WesterosCraftCode/ElectronLauncher/releases/tag/v0.0.1-alpha.11)
+* [*Alpha Update 4*](https://github.com/WesterosCraftCode/ElectronLauncher/releases/tag/v0.0.1-alpha.4)
