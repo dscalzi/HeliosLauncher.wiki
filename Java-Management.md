@@ -80,3 +80,9 @@ Advanced use only. Do not specify `-Xmx` or `-Xms` here. These values are modifi
 Available Arguments:
 * [Windows](https://docs.oracle.com/javase/8/docs/technotes/tools/windows/java.html)
 * [macOS/Linux](https://docs.oracle.com/javase/8/docs/technotes/tools/unix/java.html)
+
+---
+
+*Releated Release Notes*
+* [*Alpha Update 12*](https://github.com/WesterosCraftCode/ElectronLauncher/releases/tag/v0.0.1-alpha.12)
+* [*Alpha Update 11*](https://github.com/WesterosCraftCode/ElectronLauncher/releases/tag/v0.0.1-alpha.11)
