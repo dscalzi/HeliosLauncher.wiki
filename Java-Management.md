@@ -19,6 +19,8 @@ The launcher was designed to handle Java setup for you. If you're an advanced us
 
 Allocating RAM is easy! Just move the sliders to your desired value. You can set the value to the nearest half a gigabyte.
 
+<img src="https://i.imgur.com/jSskdiV.gif" width="75%" height="75%" alt="Java Settings">
+
 #### Technical Notes
 * WesterosCraft requires 3GB of RAM to run smoothly.
 * **We recommend setting the miminum and maximum to the same value.**
@@ -45,6 +47,8 @@ Allocating RAM is easy! Just move the sliders to your desired value. You can set
   * Windows: `bin/javaw.exe`
   * macOS/Linux: `bin/java`
 
+<img src="https://i.imgur.com/t0j9iOp.png" width="75%" height="75%" alt="Java Settings">
+
 #### Technical Notes
 
 The launcher automatically discovers valid installations of Java on your computer. If you do not have a valid installation, the launcher will prevent the game from launching. WesterosCraft requires **Java 8 x64 greater than update 52**.
@@ -70,6 +74,8 @@ If you want to manually install Java rather than having the launcher do it for y
 ### Modify JVM Arguments
 
 Advanced use only. Do not specify `-Xmx` or `-Xms` here. These values are modified by the memory sliders.
+
+<img src="https://i.imgur.com/vO2eWku.png" width="75%" height="75%" alt="Java Settings">
 
 Available Arguments:
 * [Windows](https://docs.oracle.com/javase/8/docs/technotes/tools/windows/java.html)
