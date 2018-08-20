@@ -65,6 +65,8 @@ If you want to manually install Java rather than having the launcher do it for y
     * Oracle: [Instructions](https://java.com/en/download/help/linux_x64_install.xml)
 * Try to launch the game again, the launcher should find the version you just installed. If it does not, try setting the value manually.
 
+---
+
 ### Modify JVM Arguments
 
 Advanced use only. Do not specify `-Xmx` or `-Xms` here. These values are modified by the memory sliders.
