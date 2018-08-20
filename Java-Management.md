@@ -49,7 +49,7 @@ Allocating RAM is easy! Just move the sliders to your desired value. You can set
 
 <img src="https://i.imgur.com/t0j9iOp.png" width="75%" height="75%" alt="Java Settings">
 
-#### Technical Notes
+#### Built-In Java Handling
 
 The launcher automatically discovers valid installations of Java on your computer. If you do not have a valid installation, the launcher will prevent the game from launching. WesterosCraft requires **Java 8 x64 greater than update 52**.
 
