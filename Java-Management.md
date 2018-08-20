@@ -2,7 +2,7 @@
 
 <h1 align="center">Java Management</h1>
 
-<p align="center">Customize your Java executable, allocate more ram, or experiment with JVM args.</p>
+<p align="center">Customize your Java executable, allocate more RAM, or experiment with JVM args.</p>
 
 <p align="center"><img src="https://i.imgur.com/lKIApi9.png" alt="Java Settings"></p>
 <p align="center"><em>Java Management Tab. Accessible in the settings menu.</em></p>
