@@ -46,7 +46,7 @@ Drop-In mods are custom mods added and managed by the user. These are stored loc
 Click the **Add Mods** button. This will open the system file explorer to the mods folder. Move all custom mods to that folder. When you've finished, press F5 while the launcher is focused to refresh the list.
 
 You can also simply drag and drop the mod file onto the **Add Mods** button.
-<img src="https://i.gyazo.com/c0fe7b772ec428cd206aad10fb40155c.gif" height="75%" width="75%" alt="Add Drop-In Mods">
+<img src="https://i.imgur.com/G4hXZe2.gif" height="75%" width="75%" alt="Add Drop-In Mods">
 
 #### Remove Drop-Ins
 
