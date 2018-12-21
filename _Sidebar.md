@@ -11,6 +11,7 @@
 * [**Mod Management**](https://github.com/WesterosCraftCode/ElectronLauncher/wiki/Mod-Management)
   * [Built-In Mods](https://github.com/WesterosCraftCode/ElectronLauncher/wiki/Mod-Management#built-in-mods)
   * [Drop-In Mods](https://github.com/WesterosCraftCode/ElectronLauncher/wiki/Mod-Management#drop-in-mods)
+  * [Shaders](https://github.com/WesterosCraftCode/ElectronLauncher/wiki/Mod-Management#shaderpacks)
 * [**Java Management**](https://github.com/WesterosCraftCode/ElectronLauncher/wiki/Java-Management)
   * [Automatic Java Installation](https://github.com/WesterosCraftCode/ElectronLauncher/wiki/Java-Management#automatically-install-a-valid-version-of-java)
   * [Manual Java Installation](https://github.com/WesterosCraftCode/ElectronLauncher/wiki/Java-Management#manually-installing-a-valid-version-of-java)
