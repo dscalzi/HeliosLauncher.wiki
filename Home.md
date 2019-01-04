@@ -25,9 +25,9 @@ WesterosCraft uses a custom launcher for a variety of reasons:
 
 ## Launcher Data Folder
 
-All game files are stored in the the data folder.
+All game files are stored in the the data folder. You can change this value under Launcher Settings.
 
-#### Locations
+#### Default Locations
 
 * **Windows** `AppData/Roaming/.westeroscraft/`
 * **macOS** `~/Library/Application Support/.westeroscraft/`
