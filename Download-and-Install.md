@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/WesterosCraftCode/ElectronLauncher/blob/master/app/assets/images/WesterosSealCircle.png?raw=true" width="150px" height="150px" alt="westeroscraft"></p>
+<p align="center"><img src="https://github.com/dscalzi/ElectronLauncher/blob/master/app/assets/images/SealCircle.png?raw=true" width="150px" height="150px" alt="aventium softworks"></p>
 
 <h1 align="center">Download and Install</h1>
 
@@ -8,10 +8,9 @@
 
 Download the Launcher from one of the following locations.
 
-* [WesterosCraft.com/launcher](https://westeroscraft.com/launcher)
-* [GitHub Releases (WesterosCraftCode/ElectronLauncher)](https://github.com/WesterosCraftCode/ElectronLauncher/releases)
+* [GitHub Releases (dscalzi/ElectronLauncher)](https://github.com/dscalzi/ElectronLauncher/releases)
 
-*These are the **only secure download links** for the launcher. Do not download the launcher from any other site.*
+*This is the **only secure download link** for the launcher. Do not download the launcher from any other site.*
 
 ## Installation
 
