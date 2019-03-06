@@ -1,8 +1,8 @@
-<p align="center"><img src="https://github.com/WesterosCraftCode/ElectronLauncher/blob/master/app/assets/images/WesterosSealCircle.png?raw=true" width="150px" height="150px" alt="westeroscraft"></p>
+<p align="center"><img src="https://github.com/dscalzi/ElectronLauncher/blob/master/app/assets/images/SealCircle.png?raw=true" width="150px" height="150px" alt="aventium softworks"></p>
 
-<h1 align="center"> WesterosCraft Launcher Wiki</h1>
+<h1 align="center">Electron Launcher Wiki</h1>
 
-<p align="center">A collection of support articles for the WesterosCraft Launcher.</p>
+<p align="center">A collection of support articles for Electron Launcher.</p>
 
 ## Wiki Contents
 
@@ -40,6 +40,6 @@ Screenshots and world saves are stored in the instance folder for the correspond
 
 The launcher configuration files (config.json, distribution.json) are stored in the `userData` folder.
 
-* **Windows** `%APPDATA%/WesterosCraft Launcher`
-* **macOS** `~/Library/Application Support/WesterosCraft Launcher`
-* **Linux** `$XDG_CONFIG_HOME/WesterosCraft Launcher` or `~/.config/WesterosCraft Launcher`
+* **Windows** `%APPDATA%/Electron Launcher`
+* **macOS** `~/Library/Application Support/Electron Launcher`
+* **Linux** `$XDG_CONFIG_HOME/Electron Launcher` or `~/.config/Electron Launcher`
