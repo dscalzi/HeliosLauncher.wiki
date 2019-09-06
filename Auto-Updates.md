@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/dscalzi/ElectronLauncher/blob/master/app/assets/images/SealCircle.png?raw=true" width="150px" height="150px" alt="aventium softworks"></p>
+<p align="center"><img src="https://github.com/dscalzi/HeliosLauncher/blob/master/app/assets/images/SealCircle.png?raw=true" width="150px" height="150px" alt="aventium softworks"></p>
 
 <h1 align="center">Auto-Updates</h1>
 
@@ -41,11 +41,11 @@ All alpha and beta builds are classified as pre-releases, therefore users alread
 
 <img src="https://user-images.githubusercontent.com/9703873/44085748-6d43bc1c-9f88-11e8-8106-593a5e2bd529.png" height="75%" width="75%">
 
-*See also: [Beta 1 Release Notes](https://github.com/dscalzi/ElectronLauncher/releases/tag/v1.0.0-beta.1)*
+*See also: [Beta 1 Release Notes](https://github.com/dscalzi/HeliosLauncher/releases/tag/v1.0.0-beta.1)*
  
 
 If you enjoy testing bleeding-edge updates, consider enabling this option. The more testers we have, the quicker we can push out full releases. 
 
 ---
 
-*Auto-Updater finalized in [Alpha 18](https://github.com/dscalzi/ElectronLauncher/releases/tag/v0.0.1-alpha.18).*
+*Auto-Updater finalized in [Alpha 18](https://github.com/dscalzi/HeliosLauncher/releases/tag/v0.0.1-alpha.18).*
