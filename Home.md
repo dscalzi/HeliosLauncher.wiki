@@ -1,8 +1,8 @@
-<p align="center"><img src="https://github.com/dscalzi/ElectronLauncher/blob/master/app/assets/images/SealCircle.png?raw=true" width="150px" height="150px" alt="aventium softworks"></p>
+<p align="center"><img src="https://github.com/dscalzi/HeliosLauncher/blob/master/app/assets/images/SealCircle.png?raw=true" width="150px" height="150px" alt="aventium softworks"></p>
 
-<h1 align="center">Electron Launcher Wiki</h1>
+<h1 align="center">Helios Launcher Wiki</h1>
 
-<p align="center">A collection of support articles for Electron Launcher.</p>
+<p align="center">A collection of support articles for Helios Launcher.</p>
 
 ## Wiki Contents
 
@@ -40,6 +40,6 @@ Screenshots and world saves are stored in the instance folder for the correspond
 
 The launcher configuration files (config.json, distribution.json) are stored in the `userData` folder.
 
-* **Windows** `%APPDATA%/Electron Launcher`
-* **macOS** `~/Library/Application Support/Electron Launcher`
-* **Linux** `$XDG_CONFIG_HOME/Electron Launcher` or `~/.config/Electron Launcher`
+* **Windows** `%APPDATA%/Helios Launcher`
+* **macOS** `~/Library/Application Support/Helios Launcher`
+* **Linux** `$XDG_CONFIG_HOME/Helios Launcher` or `~/.config/Helios Launcher`
