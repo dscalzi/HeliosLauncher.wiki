@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/dscalzi/ElectronLauncher/blob/master/app/assets/images/SealCircle.png?raw=true" width="150px" height="150px" alt="aventium softworks"></p>
+<p align="center"><img src="https://github.com/dscalzi/HeliosLauncher/blob/master/app/assets/images/SealCircle.png?raw=true" width="150px" height="150px" alt="aventium softworks"></p>
 
 <h1 align="center">Download and Install</h1>
 
@@ -8,7 +8,7 @@
 
 Download the Launcher from one of the following locations.
 
-* [GitHub Releases (dscalzi/ElectronLauncher)](https://github.com/dscalzi/ElectronLauncher/releases)
+* [GitHub Releases (dscalzi/HeliosLauncher)](https://github.com/dscalzi/HeliosLauncher/releases)
 
 *This is the **only secure download link** for the launcher. Do not download the launcher from any other site.*
 
