@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/dscalzi/ElectronLauncher/blob/master/app/assets/images/SealCircle.png?raw=true" width="150px" height="150px" alt="aventium softworks"></p>
+<p align="center"><img src="https://github.com/dscalzi/HeliosLauncher/blob/master/app/assets/images/SealCircle.png?raw=true" width="150px" height="150px" alt="aventium softworks"></p>
 
 <h1 align="center">Mod Management</h1>
 
@@ -78,5 +78,5 @@ Click on the **+** button and delete the pack you do not want. Note that any exi
 
 ---
 *Related Releases*
-* *Mod Management added in [Alpha Update 17](https://github.com/dscalzi/ElectronLauncher/releases/tag/v0.0.1-alpha.17).*
-* *Shader Options added in [v1.4.0](https://github.com/dscalzi/ElectronLauncher/releases/tag/v1.4.0).*
+* *Mod Management added in [Alpha Update 17](https://github.com/dscalzi/HeliosLauncher/releases/tag/v0.0.1-alpha.17).*
+* *Shader Options added in [v1.4.0](https://github.com/dscalzi/HeliosLauncher/releases/tag/v1.4.0).*
