@@ -4,7 +4,7 @@
   * [Where Files are Stored](https://github.com/dscalzi/HeliosLauncher/wiki#launcher-data-folder)
 * [**Download and Install**](https://github.com/dscalzi/HeliosLauncher/wiki/Download-and-Install)
   * [Where to Download](https://github.com/dscalzi/HeliosLauncher/wiki/Download-and-Install#downloads)
-  * [Installation](https://github.com/dscalziHeliosLauncher/wiki/Download-and-Install#installation)
+  * [Installation](https://github.com/dscalzi/HeliosLauncher/wiki/Download-and-Install#installation)
     * [Windows](https://github.com/dscalzi/HeliosLauncher/wiki/Download-and-Install#windows)
     * [MacOS](https://github.com/dscalzi/HeliosLauncher/wiki/Download-and-Install#macos)
     * [Linux](https://github.com/dscalzi/HeliosLauncher/wiki/Download-and-Install#linux)
