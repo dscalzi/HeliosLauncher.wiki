@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/dscalzi/ElectronLauncher/blob/master/app/assets/images/SealCircle.png?raw=true" width="150px" height="150px" alt="aventium softworks"></p>
+<p align="center"><img src="https://github.com/dscalzi/HeliosLauncher/blob/master/app/assets/images/SealCircle.png?raw=true" width="150px" height="150px" alt="aventium softworks"></p>
 
 <h1 align="center">Developer Mode</h1>
 
@@ -70,4 +70,4 @@ From here, the game should launch with your modified version of the client.
 
 ---
 
-See also: [Documentation on the distribution specification](https://github.com/dscalzi/ElectronLauncher/blob/master/docs/distro.md).
+See also: [Documentation on the distribution specification](https://github.com/dscalzi/HeliosLauncher/blob/master/docs/distro.md).
