@@ -20,3 +20,4 @@
   * [Custom JVM Arguments](https://github.com/dscalzi/HeliosLauncher/wiki/Java-Management#modify-jvm-arguments)
 * [**Auto-Updates**](https://github.com/dscalzi/HeliosLauncher/wiki/Auto-Updates)
 * [**Developer Mode**](https://github.com/dscalzi/HeliosLauncher/wiki/Developer-Mode)
+* [**Launchers Based On Helios**](https://github.com/dscalzi/HeliosLauncher/wiki/Launchers-Based-On-Helios)
