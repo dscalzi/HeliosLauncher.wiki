@@ -21,9 +21,9 @@ All game files are stored in the the data folder. You can change this value unde
 
 #### Default Locations
 
-* **Windows** `AppData/Roaming/.westeroscraft/`
-* **macOS** `~/Library/Application Support/.westeroscraft/`
-* **Linux** `/home/.westeroscraft/`
+* **Windows** `AppData/Roaming/.helioslauncher/`
+* **macOS** `~/Library/Application Support/.helioslauncher/`
+* **Linux** `/home/.helioslauncher/`
 
 Screenshots and world saves are stored in the instance folder for the corresponding server configuration.
 `.westeroscraft/instances/{SERVER}`
