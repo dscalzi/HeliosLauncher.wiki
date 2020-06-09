@@ -53,11 +53,14 @@ You've made changes to WesterosBlocks and wish to test these ingame.
 .westeroscraft/common/modstore/com/westeroscraft/westerosblocks/test/westerosblocks-test.jar
 ```
 
-#### Step 3 - Turn on dev mode.
+#### Step 3 - Turn on dev mode and pull the changes.
 
 * Open the console and type the following.
 ```JavaScript
 DistroManager.setDevMode(true)
+```
+```Javascript
+DistroManager.pullLocal()
 ```
 *Note: Dev mode is always false whenever you open the launcher.*
 
